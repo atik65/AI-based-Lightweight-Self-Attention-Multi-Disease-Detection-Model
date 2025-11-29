@@ -1,0 +1,8 @@
+,Accuracy,Precision (macro),Recall (macro),F1-score (macro),AUC (macro)
+DenseNet121,0.948,0.95,0.945,0.945,0.996
+EfficientNetB7,0.607,0.624,0.602,0.59,0.848
+MobileNetV3Large,0.504,0.387,0.483,0.427,0.769
+Xception,0.984,0.984,0.984,0.984,1.0
+InceptionV3,0.959,0.958,0.957,0.957,0.998
+NASNetMobile,0.843,0.865,0.831,0.828,0.977
+EfficientNetV2L,0.664,0.666,0.649,0.623,0.891
