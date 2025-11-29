@@ -1,0 +1,1 @@
+# AI-based-Lightweight-Self-Attention-Multi-Disease-Detection-Model
