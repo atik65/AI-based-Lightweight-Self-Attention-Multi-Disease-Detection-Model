@@ -1,8 +1,0 @@
-Model,Test Accuracy (%),Test Loss
-Xception,98.44,0.384
-InceptionV3,95.89,0.4561
-DenseNet121,94.75,0.5159
-NASNetMobile,84.26,0.739
-EfficientNetV2L,66.38,0.9602
-EfficientNetB7,60.71,1.0746
-MobileNetV3Large,50.35,1.367
